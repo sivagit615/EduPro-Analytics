@@ -1,0 +1,101 @@
+CourseID,CourseName,CourseCategory,CourseLevel,CourseRating
+CR00001,A/B Testing and Experiment Design,Data Science,Beginner,2.81
+CR00002,Unit Economics for SaaS,Financial Analytics,Intermediate,2.83
+CR00003,Transformer Models Explained,Artificial Intelligence,Beginner,3.74
+CR00004,Clean Pythonic Code Architecture,Python Programming,Beginner,3.47
+CR00005,Typography and Visual Hierarchy,UI/UX Design,Beginner,3.41
+CR00006,Dimensionality Reduction Techniques,Data Science,Advanced,4.23
+CR00007,Fraud Pattern Detection Basics,Financial Analytics,Advanced,3.99
+CR00008,Web Accessibility Standards,Web Development,Advanced,3.97
+CR00009,Object-Oriented Design in Python,Python Programming,Intermediate,4.05
+CR00010,Go-to-Market Execution Planning,Business Strategy,Intermediate,4.22
+CR00011,Bayesian Thinking in Practice,Data Science,Intermediate,1.91
+CR00012,Network Defense and Packet Analysis,Cybersecurity,Intermediate,3.39
+CR00013,Computer Vision with Deep Learning,Artificial Intelligence,Intermediate,1.85
+CR00014,Model Evaluation and Calibration,Machine Learning,Beginner,3.73
+CR00015,TypeScript Frontend Engineering,Web Development,Beginner,3.7
+CR00016,Prompt Engineering for Developers,Artificial Intelligence,Advanced,4.59
+CR00017,Tree Ensembles and Gradient Boosting,Machine Learning,Intermediate,4.71
+CR00018,Platform Business Models,Business Strategy,Advanced,3.87
+CR00019,Supervised Learning Foundations,Machine Learning,Beginner,3.27
+CR00020,State Management in Web Apps,Web Development,Intermediate,4.11
+CR00021,Cash Flow Valuation Techniques,Financial Analytics,Beginner,3.25
+CR00022,Design Systems and Component Tokens,UI/UX Design,Beginner,3.7
+CR00023,Web Application Security Testing,Cybersecurity,Beginner,4.54
+CR00024,Infrastructure as Code with Terraform,Cloud Computing,Beginner,3.23
+CR00025,Practical Feature Engineering,Machine Learning,Advanced,4.38
+CR00026,Building CLI Tools with Python,Python Programming,Beginner,4.28
+CR00027,Identity and Access Governance,Cybersecurity,Intermediate,2.89
+CR00028,Responsive Layout Systems,Web Development,Intermediate,4.53
+CR00029,Search Engine Optimization Strategy,Digital Marketing,Intermediate,4.29
+CR00030,Usability Testing and Heuristics,UI/UX Design,Intermediate,3.79
+CR00031,Budgeting and Variance Analysis,Financial Analytics,Beginner,3.05
+CR00032,Social Media Analytics Frameworks,Digital Marketing,Advanced,2.97
+CR00033,Kanban Flow Metrics,Project Management,Advanced,3.24
+CR00034,Applied Statistical Inference,Data Science,Advanced,4.16
+CR00035,Content Strategy and Editorial Ops,Digital Marketing,Intermediate,2.89
+CR00036,Containers and Docker Fundamentals,Cloud Computing,Beginner,4.07
+CR00037,Operational Bottleneck Analysis,Business Strategy,Advanced,2.64
+CR00038,Growth Loop Modeling,Business Strategy,Beginner,3.53
+CR00039,High-Availability System Design,Cloud Computing,Beginner,3.79
+CR00040,Conversion Rate Optimization Labs,Digital Marketing,Beginner,5.0
+CR00041,Exploratory Data Analysis with Pandas,Data Science,Advanced,2.53
+CR00042,Microinteractions and Motion Basics,UI/UX Design,Intermediate,4.95
+CR00043,Cloud Security Posture Management,Cybersecurity,Advanced,3.83
+CR00044,Kubernetes Workload Orchestration,Cloud Computing,Advanced,4.05
+CR00045,Data Storytelling and Visual Design,Data Science,Beginner,3.8
+CR00046,Resource Capacity Forecasting,Project Management,Advanced,4.08
+CR00047,Risk Register and Mitigation Planning,Project Management,Intermediate,3.57
+CR00048,Component Architecture with React,Web Development,Intermediate,4.94
+CR00049,Zero-Trust Architecture Concepts,Cybersecurity,Beginner,3.31
+CR00050,Memory Profiling and Optimization,Python Programming,Advanced,4.66
+CR00051,Program Governance Frameworks,Project Management,Beginner,3.15
+CR00052,CI/CD Automation Pipelines,Cloud Computing,Beginner,3.65
+CR00053,PostgreSQL Schema Design,Web Development,Intermediate,2.79
+CR00054,Landing Page Experimentation,Digital Marketing,Beginner,4.09
+CR00055,Natural Language Processing Core,Artificial Intelligence,Beginner,4.93
+CR00056,Corporate Financial Statement Modeling,Financial Analytics,Intermediate,3.63
+CR00057,Cross-Functional Team Leadership,Project Management,Intermediate,3.53
+CR00058,Hyperparameter Optimization Labs,Machine Learning,Advanced,2.75
+CR00059,Paid Search Campaign Analytics,Digital Marketing,Beginner,3.51
+CR00060,Probability Modeling for Analysts,Data Science,Intermediate,2.35
+CR00061,Mobile-First Interface Design,UI/UX Design,Intermediate,2.92
+CR00062,Unsupervised Clustering Workflows,Machine Learning,Intermediate,3.89
+CR00063,Python Packaging and Environments,Python Programming,Intermediate,4.82
+CR00064,Responsible AI and Fairness Auditing,Artificial Intelligence,Intermediate,5.0
+CR00065,Interactive Prototyping Workflows,UI/UX Design,Advanced,3.2
+CR00066,Anomaly Detection Systems,Machine Learning,Beginner,4.92
+CR00067,Critical Path Scheduling,Project Management,Beginner,3.91
+CR00068,Design Critique and Handoff,UI/UX Design,Intermediate,3.57
+CR00069,Data Structures and Algorithms in Python,Python Programming,Advanced,4.07
+CR00070,Strategic Decision Analysis,Business Strategy,Beginner,3.75
+CR00071,Security Operations Monitoring,Cybersecurity,Intermediate,3.79
+CR00072,FastAPI Service Development,Python Programming,Advanced,3.35
+CR00073,Speech Recognition Fundamentals,Artificial Intelligence,Advanced,2.51
+CR00074,User Research and Interview Methods,UI/UX Design,Advanced,2.39
+CR00075,Email Lifecycle Automation,Digital Marketing,Intermediate,4.26
+CR00076,Pricing Strategy and Elasticity,Business Strategy,Intermediate,3.46
+CR00077,Cryptography Essentials,Cybersecurity,Beginner,3.19
+CR00078,Neural Network Architectures,Artificial Intelligence,Advanced,3.71
+CR00079,Vulnerability Assessment Workflows,Cybersecurity,Beginner,4.38
+CR00080,Multimodal AI Applications,Artificial Intelligence,Intermediate,3.85
+CR00081,Scope Control and Change Management,Project Management,Intermediate,3.14
+CR00082,KPI Tree and OKR Design,Business Strategy,Intermediate,4.74
+CR00083,Cloud Cost Optimization Strategies,Cloud Computing,Intermediate,5.0
+CR00084,Data Wrangling and Feature Pipelines,Data Science,Intermediate,4.12
+CR00085,Modern HTML5 and Semantic CSS,Web Development,Advanced,4.53
+CR00086,Distributed Storage Systems,Cloud Computing,Intermediate,4.76
+CR00087,Asynchronous Python and Concurrency,Python Programming,Intermediate,4.66
+CR00088,Stakeholder Alignment Strategies,Project Management,Beginner,4.22
+CR00089,SQL Analytics for Decision Making,Data Science,Intermediate,4.21
+CR00090,Retrieval-Augmented Generation Systems,Artificial Intelligence,Intermediate,4.14
+CR00091,Financial Forecasting in Python,Financial Analytics,Beginner,2.77
+CR00092,Fixed Income Analytics,Financial Analytics,Beginner,4.3
+CR00093,Reinforcement Learning Principles,Artificial Intelligence,Intermediate,2.55
+CR00094,Recommendation Engine Design,Machine Learning,Intermediate,3.02
+CR00095,Inclusive and Accessible Design,UI/UX Design,Intermediate,4.81
+CR00096,Customer Segmentation Analytics,Business Strategy,Beginner,4.41
+CR00097,Threat Modeling for Engineers,Cybersecurity,Beginner,4.96
+CR00098,Agile Delivery and Sprint Planning,Project Management,Beginner,3.47
+CR00099,Technical Product Roadmapping,Project Management,Advanced,2.72
+CR00100,Production ML Pipelines,Machine Learning,Advanced,3.5
