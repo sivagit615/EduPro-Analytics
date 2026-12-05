@@ -7,7 +7,6 @@ unique ID generation, field validation, foreign-key integrity enforcement,
 persistent Excel saving, and CSV/Excel template exports.
 """
 
-from pathlib import Path
 import pandas as pd
 import streamlit as st
 
@@ -78,9 +77,9 @@ def render_page() -> None:
     cfg = get_validation_config()
 
     # Ensure template and demo files exist on disk for download
-    if not Path(DATA_TEMPLATE_PATH).exists():
+    if not DATA_TEMPLATE_PATH.exists():
         create_complete_data_template()
-    if not Path(SYNTHETIC_DEMO_PATH).exists():
+    if not SYNTHETIC_DEMO_PATH.exists():
         create_synthetic_demo_workbook()
 
     with st.expander("Workbook & Template Downloads", expanded=False):

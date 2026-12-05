@@ -51,6 +51,7 @@ def _apply_theme(
             xanchor="left",
             y=0.97,
             yanchor="top",
+            pad=dict(t=6, b=10),
             font=dict(size=16, color=THEME_COLORS["navy"], family="Inter, Segoe UI, sans-serif"),
         ),
         paper_bgcolor=THEME_COLORS["card"],
@@ -58,7 +59,7 @@ def _apply_theme(
         font=dict(color=THEME_COLORS["text"], family="Inter, Segoe UI, sans-serif", size=12),
         colorway=PLOTLY_PALETTE,
         height=height,
-        margin=dict(l=52, r=24, t=58, b=bottom_margin),
+        margin=dict(l=56, r=28, t=64, b=bottom_margin),
         legend=legend_cfg,
         hoverlabel=dict(bgcolor=THEME_COLORS["navy"], font_color="#FFFFFF"),
     )
@@ -147,9 +148,9 @@ def plot_distribution_bar(
             title,
             x_title=x_label or x_col,
             y_title=y_label or y_col,
-            bottom_margin=145,
-            height=485,
-            legend_y=-0.24,
+            bottom_margin=165,
+            height=500,
+            legend_y=-0.30,
         )
     return _apply_theme(fig, title, x_title=x_label or x_col, y_title=y_label or y_col, bottom_margin=80, height=415)
 
@@ -171,7 +172,8 @@ def plot_pie_or_donut(
         hole=hole,
         color_discrete_sequence=PLOTLY_PALETTE,
     )
-    fig.update_traces(textposition="inside", textinfo="percent+label")
+    slice_info = "percent" if df[names_col].nunique() > 5 else "percent+label"
+    fig.update_traces(textposition="inside", textinfo=slice_info, insidetextorientation="horizontal")
     return _apply_theme(fig, title, bottom_margin=40, height=390, legend_right=True)
 
 
@@ -302,9 +304,9 @@ def plot_correlation_scatter(
             title,
             x_title=x_label or x_col,
             y_title=y_label or y_col,
-            bottom_margin=145,
-            height=485,
-            legend_y=-0.24,
+            bottom_margin=165,
+            height=500,
+            legend_y=-0.30,
         )
     return _apply_theme(fig, title, x_title=x_label or x_col, y_title=y_label or y_col, bottom_margin=80, height=415)
 
@@ -375,7 +377,10 @@ def plot_heatmap(
             colorscale=[[0, THEME_COLORS["selected_bg"]], [0.5, THEME_COLORS["teal"]], [1, THEME_COLORS["navy"]]],
             text=text_vals,
             texttemplate="%{text}",
-            colorbar=dict(title=z_label),
+            colorbar=dict(
+                title=dict(text=z_label, font=dict(color=THEME_COLORS["navy"], size=12)),
+                tickfont=dict(color=THEME_COLORS["text"], size=11),
+            ),
             hoverongaps=False,
         )
     )

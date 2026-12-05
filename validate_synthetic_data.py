@@ -17,9 +17,7 @@ from pathlib import Path
 from typing import Any
 import pandas as pd
 
-from config import DATA_DIR, ORIGINAL_DATA_DIR
-
-SYNTHETIC_DIR: Path = DATA_DIR / "synthetic"
+from config import ORIGINAL_DATA_DIR, SYNTHETIC_DIR
 
 EXPECTED_TEACHER_COLS = [
     "TeacherID",

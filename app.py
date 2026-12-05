@@ -41,10 +41,11 @@ from visualizations import (
 )
 
 
-def _load_page_callable(relative_path: str) -> Callable[[], None]:
+def _load_page_callable(relative_path: str | Path) -> Callable[[], None]:
     """Import render_page() cleanly from a numbered page module under pages/."""
-    module_path = BASE_DIR / relative_path
-    module_name = Path(relative_path).stem
+    rel_path = Path(relative_path)
+    module_path = BASE_DIR / rel_path
+    module_name = rel_path.stem
     spec = importlib.util.spec_from_file_location(module_name, module_path)
     if spec is None or spec.loader is None:
         raise ImportError(f"Could not load page module: {module_path}")

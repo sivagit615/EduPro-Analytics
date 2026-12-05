@@ -23,9 +23,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from config import DATA_DIR
-
-SYNTHETIC_DIR: Path = DATA_DIR / "synthetic"
+from config import SYNTHETIC_DIR
 
 DEFAULT_NUM_TEACHERS: int = 100
 DEFAULT_NUM_COURSES: int = 100

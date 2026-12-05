@@ -14,6 +14,7 @@ from config import (
     APP_TITLE,
     COMPLETE_DATASET_PATH,
     DATA_SOURCE_MODES,
+    DATA_TEMPLATE_PATH,
     DEFAULT_VALIDATION_CONFIG,
     LOGO_PATH,
     SHEET_NAMES,
@@ -134,12 +135,21 @@ def inject_custom_css() -> None:
             border-top: 1px solid var(--edupro-border);
         }}
 
-        /* Main Area Inputs, Selectboxes, Tabs, Buttons, and Tables */
+        /* Main Area Inputs, Selectboxes, Sliders, Tabs, Buttons, and Tables */
         section[data-testid="stMain"] label,
-        section[data-testid="stMain"] label p {{
+        section[data-testid="stMain"] label p,
+        section[data-testid="stMain"] [data-testid="stCheckbox"] label p {{
             color: var(--edupro-navy) !important;
             font-weight: 600 !important;
             font-size: 0.88rem !important;
+            opacity: 1 !important;
+        }}
+        section[data-testid="stMain"] [data-testid="stThumbValue"],
+        section[data-testid="stMain"] [data-testid="stSliderTickBarMin"],
+        section[data-testid="stMain"] [data-testid="stSliderTickBarMax"] {{
+            color: var(--edupro-navy) !important;
+            font-weight: 600 !important;
+            opacity: 1 !important;
         }}
         section[data-testid="stMain"] div[data-baseweb="select"] > div,
         section[data-testid="stMain"] div[data-baseweb="input"] > div,
@@ -177,7 +187,9 @@ def inject_custom_css() -> None:
 
         /* Main Buttons */
         section[data-testid="stMain"] .stButton > button,
-        section[data-testid="stMain"] .stFormSubmitButton > button {{
+        section[data-testid="stMain"] .stFormSubmitButton > button,
+        section[data-testid="stMain"] button[data-testid="stBaseButton-secondary"],
+        section[data-testid="stMain"] button[data-testid="stBaseButton-secondaryFormSubmit"] {{
             background-color: var(--edupro-card);
             color: var(--edupro-navy);
             border: 1px solid var(--edupro-border);
@@ -185,13 +197,18 @@ def inject_custom_css() -> None:
             font-weight: 600;
             opacity: 1 !important;
         }}
-        section[data-testid="stMain"] .stButton > button:hover {{
+        section[data-testid="stMain"] .stButton > button:hover,
+        section[data-testid="stMain"] .stFormSubmitButton > button:hover,
+        section[data-testid="stMain"] button[data-testid="stBaseButton-secondary"]:hover,
+        section[data-testid="stMain"] button[data-testid="stBaseButton-secondaryFormSubmit"]:hover {{
             background-color: var(--edupro-selected);
             border-color: var(--edupro-primary);
             color: var(--edupro-navy);
         }}
         section[data-testid="stMain"] .stButton > button[kind="primary"],
         section[data-testid="stMain"] .stFormSubmitButton > button[kind="primary"],
+        section[data-testid="stMain"] button[data-testid="stBaseButton-primary"],
+        section[data-testid="stMain"] button[data-testid="stBaseButton-primaryFormSubmit"],
         section[data-testid="stMain"] .stDownloadButton > button {{
             background-color: var(--edupro-primary) !important;
             color: #FFFFFF !important;
@@ -202,11 +219,15 @@ def inject_custom_css() -> None:
         }}
         section[data-testid="stMain"] .stButton > button[kind="primary"] *,
         section[data-testid="stMain"] .stFormSubmitButton > button[kind="primary"] *,
+        section[data-testid="stMain"] button[data-testid="stBaseButton-primary"] *,
+        section[data-testid="stMain"] button[data-testid="stBaseButton-primaryFormSubmit"] *,
         section[data-testid="stMain"] .stDownloadButton > button * {{
             color: #FFFFFF !important;
         }}
         section[data-testid="stMain"] .stButton > button[kind="primary"]:hover,
         section[data-testid="stMain"] .stFormSubmitButton > button[kind="primary"]:hover,
+        section[data-testid="stMain"] button[data-testid="stBaseButton-primary"]:hover,
+        section[data-testid="stMain"] button[data-testid="stBaseButton-primaryFormSubmit"]:hover,
         section[data-testid="stMain"] .stDownloadButton > button:hover {{
             background-color: #1D4ED8 !important;
             border-color: #1D4ED8 !important;
@@ -257,7 +278,8 @@ def inject_custom_css() -> None:
             margin-bottom: var(--edupro-space-md);
             opacity: 1 !important;
         }}
-        div[data-testid="stAlert"] p {{
+        div[data-testid="stAlert"] p,
+        section[data-testid="stSidebar"] div[data-testid="stAlert"] p {{
             color: var(--edupro-text) !important;
             opacity: 1 !important;
         }}
@@ -516,7 +538,8 @@ def inject_custom_css() -> None:
         }}
 
         /* Expanders & Information Panels */
-        div[data-testid="stExpander"] {{
+        div[data-testid="stExpander"],
+        div[data-testid="stExpander"] details {{
             background-color: var(--edupro-card) !important;
             border: 1px solid var(--edupro-border) !important;
             border-radius: 10px;
@@ -637,7 +660,7 @@ def init_session_state() -> None:
         st.session_state["dataset_meta"] = meta
     if not SYNTHETIC_DEMO_PATH.exists():
         create_synthetic_demo_workbook(SYNTHETIC_DEMO_PATH)
-    if not Path(COMPLETE_DATASET_PATH).parent.parent.joinpath("templates", "EduPro_Data_Template.xlsx").exists():
+    if not DATA_TEMPLATE_PATH.exists():
         create_complete_data_template()
 
 
@@ -773,7 +796,7 @@ def render_sidebar_controls() -> None:
     """Render branding, dataset mode switcher, file upload section, and quick exports."""
     init_session_state()
     with st.sidebar:
-        if Path(LOGO_PATH).exists():
+        if LOGO_PATH.exists():
             st.image(str(LOGO_PATH), width=110)
         st.markdown(f"### {APP_TITLE}")
         st.caption(APP_SUBTITLE)
